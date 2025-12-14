@@ -1,0 +1,9 @@
+[
+    {
+        "cedula": "1111111111",
+        "nombre": "Administrador SAC",
+        "rol": "Administrador",
+        "usuario": "admin",
+        "password": "1234"
+    }
+]

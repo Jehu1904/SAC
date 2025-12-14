@@ -1,0 +1,27 @@
+[2025-11-10 19:57:36] Carrera registrada: Software - cupos: 20
+[2025-11-10 19:58:25] Carrera registrada: Psicologia - cupos: 5
+[2025-11-10 19:59:33] Postulante registrado: Alcivar Duque Luis Fernando (1304361671) - Software
+[2025-11-10 20:12:10] Carrera actualizada: Medicina - cupos: 11
+[2025-11-10 20:12:36] Carrera registrada: Biologia - cupos: 13
+[2025-11-10 20:14:04] Carrera registrada: marthita - cupos: 100
+[2025-11-10 21:58:23] Carrera actualizada: medicina - cupos: 29
+[2025-11-10 21:58:50] Carrera actualizada: Medicina - cupos: 30
+[2025-11-12 15:22:26] Carrera registrada: Fisioterapia - cupos: 30
+[2025-11-17 13:27:25] Carrera registrada: 6 - cupos: 4
+[2025-11-17 13:37:35] Carrera registrada: Tecnologias de la informacion - cupos: 4
+[2025-11-17 13:40:33] Postulante registrado: Maria Lopez (1234567890) - Tecnologias de la informacion | Nota: 880.0
+[2025-11-17 13:42:12] Asignación ejecutada: 2 postulantes procesados.
+[2025-11-17 16:47:27] Postulante registrado: Ana Torres (0102030405) - Medicina | Nota: 910.0
+[2025-11-17 16:53:30] Carrera actualizada: Marthita - cupos: 50
+[2025-11-17 16:54:34] Postulante registrado: Jehu Villamar (1316898558) - Software | Nota: 750.0
+[2025-11-17 17:05:46] Carrera registrada: cultura fisica - cupos: 50
+[2025-11-17 17:08:05] Carrera actualizada: Medicina - cupos: 40
+[2025-11-17 17:08:40] Carrera actualizada: Medicina - cupos: 50
+[2025-11-17 17:11:15] Asignación ejecutada: 4 postulantes procesados.
+[2025-11-17 17:17:01] Postulante registrado: Jehu Villamar (1316898558) - Software | Nota: 850.0
+[2025-11-17 17:18:38] Asignación ejecutada: 7 postulantes procesados.
+[2025-11-17 20:52:18] Postulante registrado: Luis Fernando Alcivar Duque (1231233212) - Software | Nota: 900.0
+[2025-11-17 20:52:21] Asignación ejecutada: 8 postulantes procesados.
+[2025-11-17 20:53:03] Asignación ejecutada: 8 postulantes procesados.
+[2025-11-19 14:14:50] Postulante registrado: bryan leonardo guaranda pionce (1316154382) - Software | Nota: 800.0
+[2025-11-19 14:16:01] Asignación ejecutada: 9 postulantes procesados.

@@ -1,0 +1,42 @@
+[
+  {
+    "nombre": "Medicina",
+    "cupos_totales": 50
+  },
+  {
+    "nombre": "Arquitectura",
+    "cupos_totales": 2
+  },
+  {
+    "nombre": "Derecho",
+    "cupos_totales": 2
+  },
+  {
+    "nombre": "Software",
+    "cupos_totales": 20
+  },
+  {
+    "nombre": "Psicologia",
+    "cupos_totales": 5
+  },
+  {
+    "nombre": "Biologia",
+    "cupos_totales": 13
+  },
+  {
+    "nombre": "Marthita",
+    "cupos_totales": 50
+  },
+  {
+    "nombre": "Fisioterapia",
+    "cupos_totales": 30
+  },
+  {
+    "nombre": "Tecnologias de la informacion",
+    "cupos_totales": 3
+  },
+  {
+    "nombre": "cultura fisica",
+    "cupos_totales": 50
+  }
+]

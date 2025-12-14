@@ -1,0 +1,65 @@
+[
+  {
+    "cedula": "0506070809",
+    "nombre": "Sofía Herrera",
+    "nota": 940.0,
+    "carrera_elegida": "Derecho",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "0102030405",
+    "nombre": "Ana Torres",
+    "nota": 910.0,
+    "carrera_elegida": "Medicina",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "1231233212",
+    "nombre": "Luis Fernando Alcivar Duque",
+    "nota": 900.0,
+    "carrera_elegida": "Software",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "0203040506",
+    "nombre": "Luis Paredes",
+    "nota": 870.0,
+    "carrera_elegida": "Medicina",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "1316898558",
+    "nombre": "Jehu Villamar",
+    "nota": 850.0,
+    "carrera_elegida": "Software",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "0304050607",
+    "nombre": "Marta López",
+    "nota": 800.0,
+    "carrera_elegida": "Arquitectura",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "1316154382",
+    "nombre": "bryan leonardo guaranda pionce",
+    "nota": 800.0,
+    "carrera_elegida": "Software",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "0405060708",
+    "nombre": "Carlos Vega",
+    "nota": 760.0,
+    "carrera_elegida": "Arquitectura",
+    "estado": "ASIGNADO"
+  },
+  {
+    "cedula": "0607080910",
+    "nombre": "Pablo Núñez",
+    "nota": 720.0,
+    "carrera_elegida": "Derecho",
+    "estado": "ASIGNADO"
+  }
+]
