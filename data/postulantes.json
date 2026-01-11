@@ -5,7 +5,7 @@
     "nota": 910.0,
     "carrera_elegida": "Medicina",
     "estado": null,
-    "pueblo_nacionalidad": "NINGUNO",
+    "pueblo_nacionalidad": "ninguno",
     "genero": "F",
     "discapacidad": false,
     "prioridad_socioeconomica": false
@@ -16,7 +16,7 @@
     "nota": 870.0,
     "carrera_elegida": "Medicina",
     "estado": null,
-    "pueblo_nacionalidad": "NINGUNO",
+    "pueblo_nacionalidad": "ninguno",
     "genero": "M",
     "discapacidad": false,
     "prioridad_socioeconomica": false
@@ -38,7 +38,7 @@
     "nota": 760.0,
     "carrera_elegida": "Arquitectura",
     "estado": null,
-    "pueblo_nacionalidad": "NINGUNO",
+    "pueblo_nacionalidad": "ninguno",
     "genero": "M",
     "discapacidad": false,
     "prioridad_socioeconomica": false
@@ -60,7 +60,7 @@
     "nota": 720.0,
     "carrera_elegida": "Derecho",
     "estado": null,
-    "pueblo_nacionalidad": "NINGUNO",
+    "pueblo_nacionalidad": "ninguno",
     "genero": "M",
     "discapacidad": false,
     "prioridad_socioeconomica": false
@@ -71,7 +71,7 @@
     "nota": 850.0,
     "carrera_elegida": "Software",
     "estado": null,
-    "pueblo_nacionalidad": "NINGUNO",
+    "pueblo_nacionalidad": "ninguno",
     "genero": "M",
     "discapacidad": false,
     "prioridad_socioeconomica": false
@@ -82,7 +82,7 @@
     "nota": 900.0,
     "carrera_elegida": "Software",
     "estado": null,
-    "pueblo_nacionalidad": "NINGUNO",
+    "pueblo_nacionalidad": "ninguno",
     "genero": "M",
     "discapacidad": false,
     "prioridad_socioeconomica": true
@@ -95,6 +95,17 @@
     "estado": null,
     "pueblo_nacionalidad": "montubio",
     "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
+  },
+  {
+    "cedula": "5555555555",
+    "nombre": "rachel troya",
+    "nota": 745.0,
+    "carrera_elegida": "Medicina",
+    "estado": null,
+    "pueblo_nacionalidad": "montubio",
+    "genero": "F",
     "discapacidad": false,
     "prioridad_socioeconomica": false
   }

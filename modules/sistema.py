@@ -12,10 +12,59 @@ class SistemaSAC:
         self.carreras = self.gestor.cargar_carreras()
         self.postulantes = self.gestor.cargar_postulantes()
 
+    # ---------------- REGISTRAR CARRERA ----------------
+    def registrar_carrera(self):
+        print("\n--- Registro de Carrera ---")
+        nombre = input("Nombre de la carrera: ").strip()
+        if not nombre:
+            print("Nombre vacío.")
+            return
+
+        if any(c.nombre.lower() == nombre.lower() for c in self.carreras):
+            print("Ya existe una carrera con ese nombre.")
+            return
+
+        try:
+            cupos = int(input("Número de cupos: ").strip())
+            if cupos < 0:
+                print("Cupos no pueden ser negativos.")
+                return
+        except ValueError:
+            print("Número de cupos inválido.")
+            return
+
+        nueva = Carrera(nombre=nombre, cupos_totales=cupos)
+        self.carreras.append(nueva)
+        self.gestor.guardar_carreras(self.carreras)
+        self.logger.registrar(f"Carrera registrada: {nombre} | Cupos: {cupos}")
+        print(f"Carrera '{nombre}' registrada con {cupos} cupos.")
+
+    # ---------------- ACTUALIZAR CARRERA ----------------
+    def actualizar_carrera(self):
+        print("\n--- Actualizar Carrera ---")
+        nombre = input("Nombre de la carrera a actualizar: ").strip()
+        carrera = next((c for c in self.carreras if c.nombre.lower() == nombre.lower()), None)
+        if not carrera:
+            print("Carrera no encontrada.")
+            return
+
+        try:
+            nuevos_cupos = int(input(f"Nuevos cupos para {carrera.nombre}: ").strip())
+            if nuevos_cupos < 0:
+                print("Cupos no pueden ser negativos.")
+                return
+        except ValueError:
+            print("Número de cupos inválido.")
+            return
+
+        carrera.cupos_totales = nuevos_cupos
+        self.gestor.guardar_carreras(self.carreras)
+        self.logger.registrar(f"Cupos actualizados: {carrera.nombre} -> {nuevos_cupos}")
+        print(f"Cupos de '{carrera.nombre}' actualizados a {nuevos_cupos}.")
+
     # ---------------- REGISTRAR POSTULANTE ----------------
     def registrar_postulante(self):
         print("\n--- Registro de postulante ---")
-
         cedula = input("Cédula: ").strip()
         nombre = input("Nombre completo: ").strip()
         carrera_elegida = input("Carrera elegida (nombre exacto): ").strip()
@@ -43,7 +92,7 @@ class SistemaSAC:
             print("Nota inválida. Debe ser un número.")
             return
 
-        # ----- NUEVOS CAMPOS SAC -----
+        # Nuevos campos SAC
         genero = input("Género (M/F): ").strip().upper()
         if genero not in ["M", "F"]:
             genero = "NO ESPECIFICA"
@@ -58,7 +107,7 @@ class SistemaSAC:
         socio = input("Prioridad socioeconómica? (S/N): ").strip().upper()
         prioridad_socio = True if socio == "S" else False
 
-        # ----- CREAR POSTULANTE -----
+        # Crear postulante
         nuevo = Postulante(
             cedula=cedula,
             nombre=nombre,
@@ -83,7 +132,7 @@ class SistemaSAC:
     def ejecutar_asignacion(self):
         print("\n--- Ejecutando asignación de cupos ---")
         if not self.carreras or not self.postulantes:
-            print("No hay suficientes datos.")
+            print("No hay suficientes datos para ejecutar asignación.")
             return
 
         resultados = self.asignador.asignar_cupos(self.postulantes, self.carreras)
@@ -117,6 +166,7 @@ class SistemaSAC:
             print(f"Carrera: {encontrado['carrera_elegida']}")
             print(f"Estado: {encontrado['estado']}")
 
+    # ---------------- MENÚ POSTULACIÓN ----------------
     def iniciar(self):
         while True:
             print("\n SISTEMA DE POSTULACIÓN ")
@@ -139,6 +189,7 @@ class SistemaSAC:
             else:
                 print("Opción inválida.")
 
+    # ---------------- MOSTRAR CARRERAS ----------------
     def mostrar_carreras(self):
         print("\n--- CARRERAS DISPONIBLES ---")
         if not self.carreras:
