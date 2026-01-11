@@ -1,9 +1,16 @@
 [
-    {
-        "cedula": "1111111111",
-        "nombre": "Administrador SAC",
-        "rol": "Administrador",
-        "usuario": "admin",
-        "password": "1234"
-    }
+  {
+    "cedula": "1111111111",
+    "nombre": "Administrador SAC",
+    "rol": "Administrador",
+    "usuario": "admin",
+    "password": "1234"
+  },
+  {
+    "cedula": "2222222222",
+    "nombre": "Coordinador SAC",
+    "rol": "Administrador",
+    "usuario": "coordinador",
+    "password": "abcd"
+  }
 ]

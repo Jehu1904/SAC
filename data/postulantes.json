@@ -4,63 +4,98 @@
     "nombre": "Ana Torres",
     "nota": 910.0,
     "carrera_elegida": "Medicina",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "NINGUNO",
+    "genero": "F",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
   },
   {
     "cedula": "0203040506",
     "nombre": "Luis Paredes",
     "nota": 870.0,
     "carrera_elegida": "Medicina",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "NINGUNO",
+    "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
   },
   {
     "cedula": "0304050607",
     "nombre": "Marta López",
     "nota": 800.0,
     "carrera_elegida": "Arquitectura",
-    "estado": null
-
+    "estado": null,
+    "pueblo_nacionalidad": "montubio",
+    "genero": "F",
+    "discapacidad": false,
+    "prioridad_socioeconomica": true
   },
   {
     "cedula": "0405060708",
     "nombre": "Carlos Vega",
     "nota": 760.0,
     "carrera_elegida": "Arquitectura",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "NINGUNO",
+    "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
   },
   {
     "cedula": "0506070809",
     "nombre": "Sofía Herrera",
     "nota": 940.0,
     "carrera_elegida": "Derecho",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "afro",
+    "genero": "F",
+    "discapacidad": false,
+    "prioridad_socioeconomica": true
   },
   {
     "cedula": "0607080910",
     "nombre": "Pablo Núñez",
     "nota": 720.0,
     "carrera_elegida": "Derecho",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "NINGUNO",
+    "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
   },
   {
     "cedula": "1316898558",
     "nombre": "Jehu Villamar",
     "nota": 850.0,
     "carrera_elegida": "Software",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "NINGUNO",
+    "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
   },
   {
     "cedula": "1231233212",
     "nombre": "Luis Fernando Alcivar Duque",
     "nota": 900.0,
     "carrera_elegida": "Software",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "NINGUNO",
+    "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": true
   },
   {
     "cedula": "1316154382",
-    "nombre": "bryan leonardo guaranda pionce",
+    "nombre": "Bryan Leonardo Guaranda Pionce",
     "nota": 800.0,
     "carrera_elegida": "Software",
-    "estado": null
+    "estado": null,
+    "pueblo_nacionalidad": "montubio",
+    "genero": "M",
+    "discapacidad": false,
+    "prioridad_socioeconomica": false
   }
 ]

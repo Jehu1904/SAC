@@ -1,17 +1,27 @@
 from modules.sistema import SistemaSAC
 from admin import menu_admin  # Panel(menú) del administrador
+from modules.gestor_ficheros import GestorFicheros
 
 def login_admin():
     print("\n--- INICIO DE SESIÓN ADMINISTRADOR ---")
+    gestor = GestorFicheros()
+    
+    # Cargar usuarios
+    try:
+        import json
+        with open("data/usuarios.json", "r", encoding="utf-8") as f:
+            usuarios = json.load(f)
+    except:
+        print("[ERROR] No se pudo cargar la lista de usuarios.")
+        return False
 
-    usuario_correcto = "admin"
-    clave_correcta = "1234"
+    usuario_input = input("Usuario: ").strip()
+    clave_input = input("Contraseña: ").strip()
 
-    usuario = input("Usuario: ").strip()
-    clave = input("Contraseña: ").strip()
+    encontrado = next((u for u in usuarios if u["usuario"] == usuario_input and u["password"] == clave_input), None)
 
-    if usuario == usuario_correcto and clave == clave_correcta:
-        print("Acceso concedido.")
+    if encontrado:
+        print(f"Acceso concedido. Bienvenido {encontrado['nombre']}")
         return True
     else:
         print("Credenciales incorrectas.")
