@@ -1,3 +1,4 @@
+
 from modules.sistema import SistemaSAC
 from admin import menu_admin  # Panel(menú) del administrador
 from modules.gestor_ficheros import GestorFicheros
@@ -43,7 +44,7 @@ def menu_principal():
 
         if opcion == "1":
             if login_admin():
-                menu_admin()
+                menu_admin(sistema)
 
         elif opcion == "2":
             print("\n Ingresando al Sistema de Postulación...")
@@ -59,7 +60,6 @@ def menu_principal():
 
 if __name__ == "__main__":
     menu_principal()
-
 #ojo
 #le dan prioridad a los montubios "por poblacion, grupo vulnerable y dependiendo del genero"
 #si estan igual en pts seria darle por merito de la u a los montubios ver articulos del senecyt

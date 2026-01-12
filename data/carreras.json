@@ -1,42 +1,112 @@
 [
   {
-    "nombre": "Medicina",
-    "cupos_totales": 50
-  },
-  {
-    "nombre": "Arquitectura",
-    "cupos_totales": 2
-  },
-  {
     "nombre": "Derecho",
-    "cupos_totales": 2
+    "cupos_totales": 120,
+    "nota_minima": 710.0
   },
   {
-    "nombre": "Software",
-    "cupos_totales": 20
+    "nombre": "Enfermería",
+    "cupos_totales": 105,
+    "nota_minima": 700.0
   },
   {
-    "nombre": "Psicologia",
-    "cupos_totales": 5
-  },
-  {
-    "nombre": "Biologia",
-    "cupos_totales": 13
-  },
-  {
-    "nombre": "Marthita",
-    "cupos_totales": 50
+    "nombre": "Odontología",
+    "cupos_totales": 70,
+    "nota_minima": 680.0
   },
   {
     "nombre": "Fisioterapia",
-    "cupos_totales": 30
+    "cupos_totales": 35,
+    "nota_minima": 650.0
   },
   {
-    "nombre": "Tecnologias de la informacion",
-    "cupos_totales": 3
+    "nombre": "Psicología",
+    "cupos_totales": 70,
+    "nota_minima": 682.0
   },
   {
-    "nombre": "cultura fisica",
-    "cupos_totales": 50
+    "nombre": "Administración de Empresas",
+    "cupos_totales": 105,
+    "nota_minima": 654.0
+  },
+  {
+    "nombre": "Contabilidad y Auditoría",
+    "cupos_totales": 80,
+    "nota_minima": 696.0
+  },
+  {
+    "nombre": "Comercio Exterior",
+    "cupos_totales": 105,
+    "nota_minima": 656.0
+  },
+  {
+    "nombre": "Arquitectura",
+    "cupos_totales": 90,
+    "nota_minima": 717.0
+  },
+  {
+    "nombre": "Economía",
+    "cupos_totales": 70,
+    "nota_minima": 650.0
+  },
+  {
+    "nombre": "Electricidad",
+    "cupos_totales": 70,
+    "nota_minima": 623.0
+  },
+  {
+    "nombre": "Ingeniería Civil",
+    "cupos_totales": 80,
+    "nota_minima": 650.0
+  },
+  {
+    "nombre": "Ingeniería Industrial",
+    "cupos_totales": 70,
+    "nota_minima": 620.0
+  },
+  {
+    "nombre": "Agropecuaria",
+    "cupos_totales": 80,
+    "nota_minima": 528.0
+  },
+  {
+    "nombre": "Alimentos",
+    "cupos_totales": 60,
+    "nota_minima": 482.0
+  },
+  {
+    "nombre": "Biología",
+    "cupos_totales": 70,
+    "nota_minima": 682.0
+  },
+  {
+    "nombre": "Software",
+    "cupos_totales": 140,
+    "nota_minima": 650.0
+  },
+  {
+    "nombre": "Tecnologías de la Información",
+    "cupos_totales": 120,
+    "nota_minima": 600.0
+  },
+  {
+    "nombre": "Comunicación",
+    "cupos_totales": 60,
+    "nota_minima": 586.0
+  },
+  {
+    "nombre": "marthita",
+    "cupos_totales": 35,
+    "nota_minima": 20.0
+  },
+  {
+    "nombre": "milchu",
+    "cupos_totales": 60,
+    "nota_minima": 30.0
+  },
+  {
+    "nombre": "jex",
+    "cupos_totales": 5,
+    "nota_minima": 5.0
   }
 ]

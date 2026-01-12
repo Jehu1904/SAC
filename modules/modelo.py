@@ -70,15 +70,14 @@ class Postulante(Persona):
             "cedula": self.cedula,
             "nombre": self.nombre,
             "nota": self.nota,
+            "nota_total": getattr(self, "nota_total", self.nota),
             "carrera_elegida": self.carrera_elegida,
             "estado": self.estado,
-
-            # Nuevos campos
             "pueblo_nacionalidad": self.pueblo_nacionalidad,
             "genero": self.genero,
             "discapacidad": self.discapacidad,
             "prioridad_socioeconomica": self.prioridad_socioeconomica
-        }
+    }
 
     @staticmethod
     def from_dict(d):
@@ -94,26 +93,24 @@ class Postulante(Persona):
         )
         p.estado = d.get("estado")
         return p
-
-
+    
 class Carrera:
-    def __init__(self, nombre: str, cupos_totales: int):
-
-        if not validar_nombre(nombre):
-            raise ValueError(f"Nombre de carrera inválido: {nombre}")
-
-        if not validar_cupos(cupos_totales):
-            raise ValueError(f"Cupos inválidos: {cupos_totales}")
-
+    def __init__(self, nombre, cupos_totales, nota_minima):
         self.nombre = nombre
-        self.cupos_totales = int(cupos_totales)
+        self.cupos_totales = cupos_totales
+        self.nota_minima = float(nota_minima)
+
+    @classmethod
+    def from_dict(cls, d):
+        return cls(
+            d["nombre"],
+            d["cupos_totales"],
+            d.get("nota_minima", 700)
+        )
 
     def to_dict(self):
         return {
             "nombre": self.nombre,
-            "cupos_totales": self.cupos_totales
+            "cupos_totales": self.cupos_totales,
+            "nota_minima": self.nota_minima
         }
-
-    @staticmethod
-    def from_dict(d):
-        return Carrera(d["nombre"], d["cupos_totales"])

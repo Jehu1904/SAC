@@ -17,3 +17,34 @@
 [2026-01-11 15:59:26] Postulante registrado: critian alvarado (1342844787) - Software | Nota: 400.0 | Pueblo: montubio | Género: M | Discapacidad: True | Socioeconómico: True
 [2026-01-11 15:59:35] Asignación ejecutada: 10 postulantes procesados.
 [2026-01-11 16:01:25] Postulante registrado: rachel troya (5555555555) - Medicina | Nota: 745.0 | Pueblo: montubio | Género: F | Discapacidad: False | Socioeconómico: False
+[2026-01-11 17:03:03] Asignación ejecutada: 10 postulantes procesados.
+[2026-01-11 17:46:59] Cupos actualizados: Medicina -> 141
+[2026-01-11 17:47:41] Asignación ejecutada: 10 postulantes procesados.
+[2026-01-11 17:50:32] Asignación ejecutada: 10 postulantes procesados.
+[2026-01-11 17:51:32] Asignación ejecutada: 10 postulantes procesados.
+[2026-01-11 17:51:53] Asignación ejecutada: 10 postulantes procesados.
+[2026-01-11 17:55:09] Postulante registrado: peque peque (1234512345) - Medicina | Nota: 680.0 | Pueblo: montubio | Género: M | Discapacidad: True | Socioeconómico: False
+[2026-01-11 17:55:14] Asignación ejecutada: 11 postulantes procesados.
+[2026-01-11 17:56:30] Asignación ejecutada: 11 postulantes procesados.
+[2026-01-11 17:57:07] Cupos actualizados: Medicina -> 140
+[2026-01-11 18:09:28] Asignación ejecutada: 11 postulantes procesados.
+[2026-01-11 18:10:32] Asignación ejecutada: 11 postulantes procesados.
+[2026-01-11 18:10:54] Asignación ejecutada: 11 postulantes procesados.
+[2026-01-11 18:25:02] Postulante eliminado: Jehu Villamar (1316898558)
+[2026-01-11 18:27:09] Postulante eliminado: rachel troya (5555555555)
+[2026-01-11 18:51:58] Carrera registrada: marthita | Cupos: 50
+[2026-01-11 19:03:18] Carrera registrada: milchu | Cupos: 70
+[2026-01-11 19:12:43] Carrera registrada: klk | Cupos: 20
+[2026-01-11 19:15:03] Carrera registrada: marthita | Cupos: 35
+[2026-01-11 19:15:39] Carrera registrada: milchu | Cupos: 50
+[2026-01-11 19:16:08] Carrera actualizada: milchu
+[2026-01-11 19:17:14] Postulante registrado: jehu villamar (1316898558)
+[2026-01-11 19:17:54] Postulante eliminado: jehu villamar (1316898558)
+[2026-01-11 19:19:08] Postulante registrado: jehu villamar (1316898558)
+[2026-01-11 19:21:18] Postulante registrado: jehu villamar (1316898558)
+[2026-01-11 19:21:39] Postulante eliminado: rachel troya (5555555555)
+[2026-01-11 19:53:16] Postulante registrado: torres (5555555555)
+[2026-01-11 19:54:15] Carrera registrada: jex | Cupos: 4 | Nota mínima: 3.0
+[2026-01-11 19:54:29] Carrera actualizada: jex
+[2026-01-11 19:55:37] Postulante registrado: axel (1094837465)
+[2026-01-11 19:56:23] Postulante eliminado: axel (1094837465)

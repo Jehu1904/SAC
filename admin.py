@@ -1,11 +1,7 @@
 from modules.sistema import SistemaSAC
 
-def menu_admin():
-    """
-    Interfaz del administrador del Sistema SAC.
-    Permite gestionar carreras y ejecutar procesos de asignación.
-    """
-    sistema = SistemaSAC()
+def menu_admin(sistema):
+    
 
     while True:
         print("\n===== PANEL DEL ADMINISTRADOR =====")
@@ -14,32 +10,28 @@ def menu_admin():
         print("3. Registrar postulante")
         print("4. Ejecutar asignación de cupos")
         print("5. Ver resultados")
-        print("6. Salir")
+        print("6. Eliminar postulante")
+        print("7. Salir")
 
         opcion = input("Seleccione una opción: ").strip()
 
         if opcion == "1":
             sistema.registrar_carrera()
-
         elif opcion == "2":
             sistema.actualizar_carrera()
-
         elif opcion == "3":
             sistema.registrar_postulante()
-
         elif opcion == "4":
             sistema.ejecutar_asignacion()
-
         elif opcion == "5":
             sistema.ver_resultados()
-
         elif opcion == "6":
+            sistema.eliminar_postulante()
+        elif opcion == "7":
             print("Cerrando sesión del administrador...")
             break
-
         else:
-            print("Opción no válida, intente nuevamente.")
-
+            print("Opción no válida.")
 
 if __name__ == "__main__":
     menu_admin()
