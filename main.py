@@ -4,6 +4,7 @@ from admin import menu_admin  # Panel(menú) del administrador
 from modules.gestor_ficheros import GestorFicheros
 
 def login_admin():
+    #Verifica las credenciales del administrador contra el archivo usuarios.json.
     print("\n--- INICIO DE SESIÓN ADMINISTRADOR ---")
     gestor = GestorFicheros()
     

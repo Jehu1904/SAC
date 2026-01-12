@@ -1,11 +1,17 @@
-import re
-from modules.gestor_ficheros import GestorFicheros
-from modules.asignador import AsignadorCupos
-from modules.modelo import Carrera, Postulante
-from modules.registro import Logger
+from modules.gestor_ficheros import GestorFicheros # Para guardar/cargar archivos.
+from modules.asignador import AsignadorCupos # Para procesar los cupos.
+from modules.modelo import Carrera, Postulante # Para crear nuevos datos.
+from modules.registro import Logger # Para guardar el historial de acciones.
 
 
 class SistemaSAC:
+    """
+    Clase controladora del sistema.
+    Coordina la interacción entre:
+    - Gestor de archivos
+    - Asignador de cupos
+    - Usuario
+    """
     def __init__(self):
         self.logger = Logger()
         self.gestor = GestorFicheros()
@@ -13,7 +19,7 @@ class SistemaSAC:
         self.carreras = self.gestor.cargar_carreras()
         self.postulantes = self.gestor.cargar_postulantes()
 
-    # ---------------- REGISTRAR CARRERA ----------------
+    #REGISTRAR CARRERA
     def registrar_carrera(self):
         print("\n--- Registro de Carrera ---")
         nombre = input("Nombre de la carrera: ").strip()
@@ -21,7 +27,7 @@ class SistemaSAC:
         if not nombre:
             print("Nombre vacío.")
             return
-
+        # any() Devuelve True si encuentra al menos un elemento que cumpla la condición.
         if any(c.nombre.lower() == nombre.lower() for c in self.carreras):
             print("Ya existe una carrera con ese nombre.")
             return
@@ -43,7 +49,7 @@ class SistemaSAC:
         self.logger.registrar(f"Carrera registrada: {nombre} | Cupos: {cupos} | Nota mínima: {nota_minima}")
         print(f"Carrera '{nombre}' registrada correctamente.")
 
-    # ---------------- ACTUALIZAR CARRERA ----------------
+    #ACTUALIZAR CARRERA
     def actualizar_carrera(self):
         print("\n--- Actualizar carrera existente ---")
 
@@ -78,7 +84,7 @@ class SistemaSAC:
         self.logger.registrar(f"Carrera actualizada: {carrera.nombre}")
         print("Carrera actualizada correctamente.")
 
-    # ---------------- REGISTRAR POSTULANTE ----------------
+    #REGISTRAR POSTULANTE
     def registrar_postulante(self):
         print("\n--- Registro de postulante ---")
         cedula = input("Cédula: ").strip()
@@ -92,7 +98,7 @@ class SistemaSAC:
         if any(p.cedula == cedula for p in self.postulantes):
             print("Ya existe un postulante con esa cédula.")
             return
-
+        # next(): Busca el primer elemento que coincida con la carrera buscada.
         carrera = next((c for c in self.carreras if c.nombre.lower() == carrera_elegida.lower()), None)
         if not carrera:
             print("Carrera no encontrada.")
@@ -124,11 +130,13 @@ class SistemaSAC:
         )
 
         self.postulantes.append(nuevo)
+        # .guardar_postulantes(): Escribe la lista actualizada en el archivo JSON.
         self.gestor.guardar_postulantes(self.postulantes)
+        # .registrar(): Escribe la acción en el log_sistema.txt.
         self.logger.registrar(f"Postulante registrado: {nombre} ({cedula})")
         print("Postulante registrado correctamente.")
 
-    # ---------------- ELIMINAR POSTULANTE ----------------
+    #ELIMINAR POSTULANTE
     def eliminar_postulante(self):
         print("\n--- Eliminar postulante ---")
         cedula = input("Cédula del postulante a eliminar: ").strip()
@@ -143,20 +151,23 @@ class SistemaSAC:
         self.logger.registrar(f"Postulante eliminado: {postulante.nombre} ({cedula})")
         print(f"Postulante '{postulante.nombre}' eliminado correctamente.")
 
-    # ---------------- ASIGNACIÓN ----------------
+    #ASIGNACIÓN
+    #Ejecuta todo el proceso SAC.
     def ejecutar_asignacion(self):
+        #Llama al asignador para procesar a todos los postulantes.
         print("\n--- Ejecutando asignación de cupos ---")
+        # resultados: Guarda la lista de diccionarios con los estados actualizados.
         resultados = self.asignador.asignar_cupos(self.postulantes, self.carreras)
         self.gestor.guardar_resultados(resultados)
         print("Asignación completada.")
 
-    # ---------------- MOSTRAR CARRERAS ----------------
+    #MOSTRAR CARRERAS
     def mostrar_carreras(self):
         print("\n--- CARRERAS DISPONIBLES ---")
         for c in self.carreras:
             print(f"- {c.nombre} | Cupos: {c.cupos_totales} | Nota mínima: {c.nota_minima}")
 
-    # ---------------- CONSULTA POSTULANTE ----------------
+    #CONSULTA POSTULANTE
     def menu_postulante(self):
         print("\n--- CONSULTA DE RESULTADOS ---")
         cedula = input("Ingrese su cédula: ").strip()
@@ -172,7 +183,7 @@ class SistemaSAC:
         print(f"Carrera: {r['carrera_elegida']}")
         print(f"Estado: {r['estado']}")
 
-    # ---------------- MENÚ POSTULACIÓN ----------------
+    #MENÚ POSTULACIÓN
     def iniciar(self):
         while True:
             print("\n--- SISTEMA DE POSTULACIÓN ---")
@@ -194,7 +205,7 @@ class SistemaSAC:
             else:
                 print("Opción inválida.")
 
-    # ---------------- VER RESULTADOS (ADMIN) ----------------
+    # VER RESULTADOS (ADMIN)
     def ver_resultados(self):
         print("\n--- Resultados de Asignación ---")
         resultados = self.gestor.cargar_resultados()
